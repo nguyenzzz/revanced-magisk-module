@@ -36,6 +36,7 @@ enable-update-checks = false
 build-mode = "apk"
 excluded-patches = "'AMOLED dark theme'"
 patches-source = "Akash-Sriram/morphe-google-photos"
+version = "latest"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
 archive-dlurl = "https://archive.org/download/hoctap-apks/apks/com.google.android.apps.photos"
 enable-update-checks = false
