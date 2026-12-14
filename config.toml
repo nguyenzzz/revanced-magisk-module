@@ -34,8 +34,9 @@ enable-update-checks = false
 
 [GooglePhotos]
 build-mode = "apk"
-excluded-patches = "'AMOLED dark theme'"
-patches-source = "Akash-Sriram/morphe-google-photos"
+#excluded-patches = "'AMOLED dark theme'"
+patches-source = "k4z3x0r/kazexor-patches"
+rv-brand = "kazexor"
 version = "latest"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
 archive-dlurl = "https://archive.org/download/hoctap-apks/apks/com.google.android.apps.photos"
